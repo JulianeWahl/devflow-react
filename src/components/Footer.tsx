@@ -1,13 +1,6 @@
-import { Github, Twitter, Linkedin, Mail } from "lucide-react";
+import { Github, Linkedin, Mail } from "lucide-react";
 import { useEffect, useState } from "react";
 import Loader from "./Loader";
-
-const footerLinks = {
-  Product: ["Features", "Pricing", "Security", "Roadmap", "Changelog"],
-  Company: ["About", "Blog", "Careers", "Press", "Partners"],
-  Resources: ["Documentation", "Help Center", "Community", "API Reference", "Status"],
-  Legal: ["Privacy", "Terms", "Cookie Policy", "Licenses", "Compliance"],
-};
 
 export default function Footer() {
 
@@ -37,8 +30,8 @@ export default function Footer() {
       <div className="absolute top-10 left-10 w-72 h-72 bg-violet-500/10 rounded-full blur-3xl animate-pulse" />
       <div className="absolute bottom-10 right-10 w-96 h-96 bg-fuchsia-500/10 rounded-full blur-3xl animate-pulse delay-1000" />
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 sm:py-12 lg:py-16">
-        <div className="hidden sm:grid sm:grid-cols-3 lg:grid-cols-6 gap-6 sm:gap-8 lg:gap-12 mb-8 sm:mb-12">
-          <div className="col-span-1 sm:col-span-3 lg:col-span-2 text-center sm:text-left">
+        <div className="hidden sm:block mb-8 sm:mb-12">
+          <div className="text-center sm:text-left">
 
           <div className="flex items-center justify-center sm:justify-start gap-2 mb-4">
 
@@ -60,15 +53,6 @@ export default function Footer() {
             <div className="flex justify-center sm:justify-start space-x-4">
 
               <a
-                href="https://x.com/vraudev"
-                target="_blank"
-                rel="noopener noreferrer"
-                className="p-2.5 bg-white/5 rounded-lg hover:bg-white/10 transition-colors"
-              >
-                <Twitter className="w-5 h-5" />
-              </a>
-
-              <a
                 href="https://github.com/JulianeWahl"
                 target="_blank"
                 rel="noopener noreferrer"
@@ -87,7 +71,7 @@ export default function Footer() {
               </a>
 
               <a
-                href="mailto:julianedev2026@gmail.com"
+                href="mailto:julianewahl794@gmail.com"
                 className="p-2.5 bg-white/5 rounded-lg hover:bg-white/10 transition-colors"
               >
                 <Mail className="w-5 h-5" />
@@ -95,37 +79,6 @@ export default function Footer() {
 
             </div>
           </div>
-          <div className="sm:col-span-3 lg:col-span-4">
-            <div className="grid grid-cols-3 lg:grid-cols-4 gap-6 sm:gap-8 lg:gap-12">
-
-              {Object.entries(footerLinks).map(([category, links]) => (
-                <div key={category}>
-
-                  <h3 className="font-semibold text-white mb-4">
-                    {category}
-                  </h3>
-
-                  <ul className="space-y-3">
-
-                    {links.map((link) => (
-                      <li key={link}>
-                        <a
-                          href="#"
-                          className="text-gray-400 hover:text-white transition-colors text-sm"
-                        >
-                          {link}
-                        </a>
-                      </li>
-                    ))}
-
-                  </ul>
-
-                </div>
-              ))}
-
-            </div>
-          </div>
-
         </div>
         <div className="pt-8 border-t border-white/10">
 
@@ -134,31 +87,6 @@ export default function Footer() {
             <p className="text-gray-400 text-sm">
               © 2025 JulianeWahl. All rights reserved.
             </p>
-
-            <div className="flex items-center space-x-6 text-sm">
-
-              <a
-                href="#"
-                className="text-gray-400 hover:text-white transition-colors"
-              >
-                Privacy Policy
-              </a>
-
-              <a
-                href="#"
-                className="text-gray-400 hover:text-white transition-colors"
-              >
-                Terms of Service
-              </a>
-
-              <a
-                href="#"
-                className="text-gray-400 hover:text-white transition-colors"
-              >
-                Cookie Settings
-              </a>
-
-            </div>
 
           </div>
 
